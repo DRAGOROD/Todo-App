@@ -8,8 +8,8 @@ HTML
 CSS
 JavaScript
 
-**⚙️Process*
-Used JavaScript to handle:Form submissions, Task creation, Editing tasks, Deleting tasks, Displaying tasks dynamically, Data persistence
+**⚙️Process**
+handling: Form submissions, Task creation, Editing tasks, Deleting tasks, Displaying tasks dynamically, Data persistence
 Stored tasks in localStorage so that they remain available even after refreshing the page.
 User interaction improvements
 Added a confirmation dialog to prevent accidental loss of unsaved changes.
